@@ -1,0 +1,26 @@
+# Build output
+build/
+out/
+bin/
+obj/
+x64/
+x86/
+Debug/
+Release/
+cmake-build-*/
+CMakeUserPresets.json
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vcxproj.user
+*.aps
+*.ncb
+*.VC.db
+*.VC.opendb
+*.ipch
+
+# OS junk
+Thumbs.db
+.DS_Store
